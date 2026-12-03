@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Hey+there%2C+I'm+Harshit+Abhinav+%F0%9F%91%8B;I+build+OSes%2C+ML+models+%26+pixel+cities;CS+%40+GITAM+%7C+ex-AI%2FML+Intern+%40+Intel;Turning+caffeine+into+commits+%E2%98%95%E2%86%92%F0%9F%92%BB" alt="Typing intro" />
 
 <p>
-  <a href="https://portfolio-two-phi-n6bjccc7mx.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Mission_Control-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://abhinavportf.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/abhinav68402/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:yelletimohan098@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=abhi68402&label=Profile%20views&color=00D9FF&style=for-the-badge" />
@@ -81,7 +81,7 @@ A **RISC-V operating system** written from scratch in C. Its twist: the CPU *fre
 </td>
 <td width="50%" valign="top">
 
-### 🏙️ [Hyderabad Days](https://github.com/abhi68402/8bithyd)
+### 🏙️ [Hyderabad Days](https://github.com/abhi68402/8bithyd) · [Live ↗](https://abhi68402.github.io/8bithyd/)
 A living **2:1 dimetric pixel-art simulation** of Hyderabad, built on real-world geography.
 
 `TypeScript` `Canvas` `Simulation` `Pixel Art`
@@ -99,7 +99,7 @@ A living **2:1 dimetric pixel-art simulation** of Hyderabad, built on real-world
 </td>
 <td width="50%" valign="top">
 
-### 🛰️ [Mission Control Portfolio](https://github.com/abhi68402/portfolio) · [Live ↗](https://portfolio-two-phi-n6bjccc7mx.vercel.app)
+### 🛰️ [Mission Control Portfolio](https://github.com/abhi68402/portfolio)
 My portfolio as a spacecraft console, with a Canvas minigame and a hidden terminal easter egg.
 
 `React` `Vite` `Tailwind` `Canvas`
@@ -109,7 +109,7 @@ My portfolio as a spacecraft console, with a Canvas minigame and a hidden termin
 <tr>
 <td width="50%" valign="top">
 
-### 🔬 [Team ClearSight](https://github.com/abhi68402/Team-ClearSight)
+### 🔬 [Project ClearSight](https://github.com/abhi68402/Project-ClearSight)
 Real-time **image sharpening** via knowledge distillation (SwinIR → IMDN) for Intel Unnati, targeting 1080p at 30–60 fps.
 
 `PyTorch` `Knowledge Distillation` `CV`
@@ -127,7 +127,7 @@ Real-time **image sharpening** via knowledge distillation (SwinIR → IMDN) for 
 <tr>
 <td width="50%" valign="top">
 
-### 📚 [XAT Prep](https://github.com/abhi68402/xat-prep)
+### 📚 [XAT Prep](https://github.com/abhi68402/xat-prep) · [Live ↗](https://abhi68402.github.io/xat-prep/)
 Personal exam-prep platform with study plans, mocks using XAT marking, analytics and an AI tutor.
 
 `JavaScript` `AI` `EdTech`
@@ -135,7 +135,7 @@ Personal exam-prep platform with study plans, mocks using XAT marking, analytics
 </td>
 <td width="50%" valign="top">
 
-### ♻️ [EcoBin](https://github.com/abhi68402/EcoBin)
+### ♻️ [EcoBin](https://github.com/abhi68402/EcoBin) · [Live ↗](https://abhi68402.github.io/EcoBin/)
 IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards and analytics.
 
 `IoT` `Arduino` `Dashboards`
@@ -200,7 +200,7 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 Next step → https://www.linkedin.com/in/abhinav68402/
 ```
 
-There's also a hidden terminal in my [portfolio](https://portfolio-two-phi-n6bjccc7mx.vercel.app). Try finding it 👀
+My [Mission Control portfolio](https://github.com/abhi68402/portfolio) hides a whole terminal too. Try finding it 👀
 
 </details>
 
