@@ -167,6 +167,22 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhi68402/abhi68402/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhi68402/abhi68402/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/abhi68402/abhi68402/output/github-snake-dark.svg" />
+</picture>
+
+<sub>Yes, it eats my commits. No, I'm not okay about it. 🐍</sub>
+
+</div>
+
+---
+
 ## 🕹️ Easter Egg
 
 <details>
