@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:00D9FF,100:2CB67D&height=220&section=header&text=Gompa%20Harshit%20Abhinav&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Systems%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Creative%20Code&descAlignY=56&descSize=18&animation=fadeIn" width="100%" />
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Hey+there%2C+I'm+Harshit+Abhinav+%F0%9F%91%8B;I+build+OSes%2C+ML+models+%26+pixel+cities;CS+%40+GITAM+%7C+ex-AI%2FML+Intern+%40+Intel;Turning+caffeine+into+commits+%E2%98%95%E2%86%92%F0%9F%92%BB" alt="Typing intro" />
@@ -7,6 +9,12 @@
   <a href="https://www.linkedin.com/in/abhinav68402/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:yelletimohan098@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=abhi68402&label=Profile%20views&color=00D9FF&style=for-the-badge" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Open_to_Internships_%26_Full--time-2CB67D?style=flat-square&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/Based_in-Hyderabad,_India-FF8906?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Powered_by-Chai_%E2%98%95-8B5E3C?style=flat-square" />
 </p>
 
 </div>
@@ -26,6 +34,16 @@ learning:  OS internals, WebGL, and how to sleep before 2 AM (in progress)
 ask_me:    Python, PyTorch, React, C, or why consent faults are a cool idea
 fun_fact:  I once taught a 1080p image-sharpening model to run at 60 fps 🚀
 ```
+
+---
+
+## ⚡ Right Now
+
+| 🧪 Project | 🔧 What's happening | 📈 Progress |
+|:--|:--|:--|
+| **Sigrun OS** | Building the consent-fault kernel | ![](https://geps.dev/progress/70?dangerColor=7F5AF0&warningColor=7F5AF0&successColor=00D9FF) |
+| **Hyderabad Days** | Filling the pixel city with life | ![](https://geps.dev/progress/55?dangerColor=7F5AF0&warningColor=7F5AF0&successColor=00D9FF) |
+| **Coffee intake** | Holding steady | ![](https://geps.dev/progress/100?dangerColor=7F5AF0&warningColor=7F5AF0&successColor=00D9FF) |
 
 ---
 
@@ -149,14 +167,26 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 
 ---
 
-## 📊 GitHub Telemetry
+## 🕹️ Easter Egg
 
-<div align="center">
+<details>
+<summary><b>Psst, click here for a secret</b></summary>
+<br/>
 
+```text
+> sudo hire abhinav
+[sudo] password for recruiter: ********
+✔ Access granted.
+✔ Loading skills........................ done
+✔ Compiling enthusiasm.................. done
+✔ Shipping projects..................... always
 
-<img src="https://streak-stats.demolab.com?user=abhi68402&theme=tokyonight&hide_border=true" />
+Next step → https://www.linkedin.com/in/abhinav68402/
+```
 
-</div>
+There's also a hidden terminal in my [portfolio](https://portfolio-two-phi-n6bjccc7mx.vercel.app). Try finding it 👀
+
+</details>
 
 ---
 
