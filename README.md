@@ -153,12 +153,8 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abhi68402&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhi68402&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <img src="https://streak-stats.demolab.com?user=abhi68402&theme=tokyonight&hide_border=true" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhi68402&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
