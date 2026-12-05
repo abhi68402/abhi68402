@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Hey+there%2C+I'm+Harshit+Abhinav+%F0%9F%91%8B;I+build+OSes%2C+ML+models+%26+pixel+cities;CS+grad+%2726+%7C+AI%2FML+Engineer;Turning+caffeine+into+commits+%E2%98%95%E2%86%92%F0%9F%92%BB" alt="Typing intro" />
 
 <p>
-  <a href="https://www.abhinavdev.site"><img src="https://img.shields.io/badge/abhinavdev.site-Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.abhinavdev.site" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/abhinavdev.site-Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/harshit-abhinav-29ba54232/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:gompaharshit7@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=abhi68402&label=Profile%20views&color=00D9FF&style=for-the-badge" />
@@ -81,7 +81,7 @@ A **RISC-V operating system** written from scratch in C. Its twist: the CPU *fre
 </td>
 <td width="50%" valign="top">
 
-### 🏙️ [Hyderabad Days](https://github.com/abhi68402/8bithyd) · [Live ↗](https://abhi68402.github.io/8bithyd/)
+### 🏙️ [Hyderabad Days](https://github.com/abhi68402/8bithyd) · <a href="https://abhi68402.github.io/8bithyd/" target="_blank" rel="noopener noreferrer">Live ↗</a>
 A living **2:1 dimetric pixel-art simulation** of Hyderabad, built on real-world geography.
 
 `TypeScript` `Canvas` `Simulation` `Pixel Art`
@@ -91,7 +91,7 @@ A living **2:1 dimetric pixel-art simulation** of Hyderabad, built on real-world
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 [Vyu](https://github.com/abhi68402/vyu) · [Live ↗](https://www.cinevyu.site)
+### 🎬 [Vyu](https://github.com/abhi68402/vyu) · <a href="https://www.cinevyu.site" target="_blank" rel="noopener noreferrer">Live ↗</a>
 *View your seat before you sit.* A **3D seat-view explorer** for Hyderabad cinemas that scores every seat from 0 to 100.
 
 `JavaScript` `three.js` `PWA`
@@ -99,7 +99,7 @@ A living **2:1 dimetric pixel-art simulation** of Hyderabad, built on real-world
 </td>
 <td width="50%" valign="top">
 
-### 🛰️ [Mission Control Portfolio](https://github.com/abhi68402/portfolio) · [Live ↗](https://www.abhinavdev.site)
+### 🛰️ [Mission Control Portfolio](https://github.com/abhi68402/portfolio) · <a href="https://www.abhinavdev.site" target="_blank" rel="noopener noreferrer">Live ↗</a>
 My portfolio as a spacecraft console, with a Canvas minigame and a hidden terminal easter egg.
 
 `React` `Vite` `Tailwind` `Canvas`
@@ -127,7 +127,7 @@ Real-time **image sharpening** via knowledge distillation (SwinIR → IMDN) for 
 <tr>
 <td width="50%" valign="top">
 
-### 📚 [XAT Prep](https://github.com/abhi68402/xat-prep) · [Live ↗](https://abhi68402.github.io/xat-prep/)
+### 📚 [XAT Prep](https://github.com/abhi68402/xat-prep) · <a href="https://abhi68402.github.io/xat-prep/" target="_blank" rel="noopener noreferrer">Live ↗</a>
 Personal exam-prep platform with study plans, mocks using XAT marking, analytics and an AI tutor.
 
 `JavaScript` `AI` `EdTech`
@@ -135,7 +135,7 @@ Personal exam-prep platform with study plans, mocks using XAT marking, analytics
 </td>
 <td width="50%" valign="top">
 
-### ♻️ [EcoBin](https://github.com/abhi68402/EcoBin) · [Live ↗](https://abhi68402.github.io/EcoBin/)
+### ♻️ [EcoBin](https://github.com/abhi68402/EcoBin) · <a href="https://abhi68402.github.io/EcoBin/" target="_blank" rel="noopener noreferrer">Live ↗</a>
 IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards and analytics.
 
 `IoT` `Arduino` `Dashboards`
@@ -177,29 +177,6 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 <sub>Hyderabad, India · Charminar, Hussain Sagar & Hi-Tech City, hand-built in pixels</sub>
 
 </div>
-
----
-
-## 🕹️ Easter Egg
-
-<details>
-<summary><b>Psst, click here for a secret</b></summary>
-<br/>
-
-```text
-> sudo hire abhinav
-[sudo] password for recruiter: ********
-✔ Access granted.
-✔ Loading skills........................ done
-✔ Compiling enthusiasm.................. done
-✔ Shipping projects..................... always
-
-Next step → https://www.linkedin.com/in/harshit-abhinav-29ba54232/
-```
-
-My portfolio at [abhinavdev.site](https://www.abhinavdev.site) hides a whole terminal too. Try finding it 👀
-
-</details>
 
 ---
 
