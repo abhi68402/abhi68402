@@ -2,17 +2,17 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Hey+there%2C+I'm+Harshit+Abhinav+%F0%9F%91%8B;I+build+OSes%2C+ML+models+%26+pixel+cities;CS+%40+GITAM+%7C+ex-AI%2FML+Intern+%40+Intel;Turning+caffeine+into+commits+%E2%98%95%E2%86%92%F0%9F%92%BB" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Hey+there%2C+I'm+Harshit+Abhinav+%F0%9F%91%8B;I+build+OSes%2C+ML+models+%26+pixel+cities;CS+grad+%2726+%7C+AI%2FML+Engineer;Turning+caffeine+into+commits+%E2%98%95%E2%86%92%F0%9F%92%BB" alt="Typing intro" />
 
 <p>
   <a href="https://www.abhinavdev.site"><img src="https://img.shields.io/badge/abhinavdev.site-Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/abhinav68402/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:yelletimohan098@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/harshit-abhinav-29ba54232/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:gompaharshit7@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=abhi68402&label=Profile%20views&color=00D9FF&style=for-the-badge" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Status-Open_to_Internships_%26_Full--time-2CB67D?style=flat-square&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Open_to_full--time_roles-2CB67D?style=flat-square&logo=rocket&logoColor=white" />
   <img src="https://img.shields.io/badge/Based_in-Hyderabad,_India-FF8906?style=flat-square&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Powered_by-Chai_%E2%98%95-8B5E3C?style=flat-square" />
 </p>
@@ -27,12 +27,12 @@ $ whoami
 
 ```yaml
 name:      Gompa Harshit Abhinav
-role:      CS Engineering student @ GITAM University  (GPA 8.10 / 10)
-focus:     [ Machine Learning, Systems Programming, Full-Stack, Creative Coding ]
+role:      AI / ML Engineer · B.Tech CSE, GITAM University (Class of 2026, CGPA 8.33)
+focus:     [ Deep Learning, Computer Vision, Full-Stack, Systems ]
 currently: building a RISC-V OS from scratch & a pixel-art Hyderabad in the browser
-learning:  OS internals, WebGL, and how to sleep before 2 AM (in progress)
+learning:  LLMs & RAG, model deployment (MLOps), transformers for vision
 ask_me:    Python, PyTorch, React, C, or why consent faults are a cool idea
-fun_fact:  I once taught a 1080p image-sharpening model to run at 60 fps 🚀
+seeking:   full-time roles in AI / ML or software engineering
 ```
 
 ---
@@ -41,7 +41,7 @@ fun_fact:  I once taught a 1080p image-sharpening model to run at 60 fps 🚀
 
 | 🧪 Project | 🔧 What's happening | 📈 Progress |
 |:--|:--|:--|
-| **Sigrun OS** | Building the consent-fault kernel | ![](https://geps.dev/progress/70?dangerColor=7F5AF0&warningColor=7F5AF0&successColor=00D9FF) |
+| **Sigrun OS** | Building the consent-fault kernel | ![](https://geps.dev/progress/62?dangerColor=7F5AF0&warningColor=7F5AF0&successColor=00D9FF) |
 | **Hyderabad Days** | Filling the pixel city with life | ![](https://geps.dev/progress/55?dangerColor=7F5AF0&warningColor=7F5AF0&successColor=00D9FF) |
 | **Coffee intake** | Holding steady | ![](https://geps.dev/progress/100?dangerColor=7F5AF0&warningColor=7F5AF0&successColor=00D9FF) |
 
@@ -92,9 +92,9 @@ A living **2:1 dimetric pixel-art simulation** of Hyderabad, built on real-world
 <td width="50%" valign="top">
 
 ### 🎬 [Vyu](https://github.com/abhi68402/vyu) · [Live ↗](https://www.cinevyu.site)
-*View your seat before you sit.* A **3D seat-view explorer** for 13 Hyderabad cinema halls.
+*View your seat before you sit.* A **3D seat-view explorer** for Hyderabad cinemas that scores every seat from 0 to 100.
 
-`JavaScript` `3D` `Web`
+`JavaScript` `three.js` `PWA`
 
 </td>
 <td width="50%" valign="top">
@@ -110,7 +110,7 @@ My portfolio as a spacecraft console, with a Canvas minigame and a hidden termin
 <td width="50%" valign="top">
 
 ### 🔬 [Project ClearSight](https://github.com/abhi68402/Project-ClearSight)
-Real-time **image sharpening** via knowledge distillation (SwinIR → IMDN) for Intel Unnati, targeting 1080p at 30–60 fps.
+Real-time **image sharpening** via knowledge distillation (SwinIR → IMDN) for Intel Unnati. Led the team; 1080p at 30–60 FPS with a 95% smaller model.
 
 `PyTorch` `Knowledge Distillation` `CV`
 
@@ -149,13 +149,14 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 ## 💼 Experience
 
 ```diff
-+ AI/ML Intern · Intel Corporation
-  ├─ Distilled SwinIR into a lightweight IMDN model for real-time image sharpening
-  └─ Optimised for 1080p at 30–60 fps with GPU-accelerated training
++ AI/ML Intern (Team Lead) · Intel Unnati Industrial Training · May–Jul 2025
+  ├─ Led a 3-person team distilling a SwinIR teacher into a lightweight IMDN student (PyTorch)
+  ├─ Reached SSIM above 0.90 and MOS of 4.0/5+ on DIV2K and Unsplash
+  └─ Real-time 1080p at 30–60 FPS; model shrunk from 38 MB to 1.8 MB (95% smaller)
 
-+ Software Engineering Intern · SmartKnower
-  ├─ Built a CNN for MNIST with a tuned preprocessing pipeline for high accuracy
-  └─ Led a team of 5 across Python, TensorFlow/Keras and deep learning projects
++ Software Engineering Intern · SmartKnower · Oct–Dec 2022
+  ├─ Trained a CNN on MNIST in TensorFlow/Keras, reaching 95% accuracy
+  └─ Led a 5-member team through pre-processing, training, evaluation and tuning
 ```
 
 ## 🏅 Certifications
@@ -193,7 +194,7 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 ✔ Compiling enthusiasm.................. done
 ✔ Shipping projects..................... always
 
-Next step → https://www.linkedin.com/in/abhinav68402/
+Next step → https://www.linkedin.com/in/harshit-abhinav-29ba54232/
 ```
 
 My portfolio at [abhinavdev.site](https://www.abhinavdev.site) hides a whole terminal too. Try finding it 👀
