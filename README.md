@@ -167,13 +167,13 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 
 ---
 
-## 💻 Boot Sequence
+## 🏙️ Home Base
 
 <div align="center">
 
-<img src="./assets/boot.svg" alt="Terminal boot sequence loading my profile" width="100%" />
+<img src="./assets/hyderabad.svg" alt="Animated pixel-art Hyderabad skyline cycling from day to night" width="100%" />
 
-<sub>Every visit reboots me. Still no sleep schedule. 🫠</sub>
+<sub>Hyderabad, India · Charminar, Hussain Sagar & Hi-Tech City, hand-built in pixels</sub>
 
 </div>
 
