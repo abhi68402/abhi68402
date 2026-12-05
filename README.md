@@ -167,17 +167,13 @@ IoT smart-dustbin network on Arduino + Blynk, with live fill-level dashboards an
 
 ---
 
-## 🐍 Contribution Snake
+## 💻 Boot Sequence
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhi68402/abhi68402/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhi68402/abhi68402/output/github-snake.svg" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/abhi68402/abhi68402/output/github-snake-dark.svg" />
-</picture>
+<img src="./assets/boot.svg" alt="Terminal boot sequence loading my profile" width="100%" />
 
-<sub>Yes, it eats my commits. No, I'm not okay about it. 🐍</sub>
+<sub>Every visit reboots me. Still no sleep schedule. 🫠</sub>
 
 </div>
 
